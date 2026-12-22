@@ -1,0 +1,9 @@
+data-rs/target/
+target/
+raw/
+shards/
+checkpoints/
+tok.json
+.env
+__pycache__/
+*.pt
