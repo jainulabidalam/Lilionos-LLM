@@ -1,4 +1,6 @@
 import json
+import os
+import sys
 from pathlib import Path
 from datasets import load_dataset
 
@@ -50,3 +52,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    sys.stdout.flush()
+    os._exit(0)
